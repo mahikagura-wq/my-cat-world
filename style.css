@@ -1,0 +1,187 @@
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #fdf6f0; /* Soft cream color */
+    color: #444;
+}
+
+/* Navbar */
+.navbar {
+    background: #ff9f43; /* Warm orange */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placecats.com/1200/600');
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+.btn {
+    background: #ff9f43;
+    padding: 10px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ee5253;
+}
+
+/* Breed Grid */
+.breed-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 50px 5%;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* This targets all links inside the footer */
+footer a {
+    color: #ffffff !important; /* Forces the color to white */
+    text-decoration: none;      /* Removes the underline */
+    font-weight: bold;
+    background-color: #ff9f43;  /* Adds a bright orange background to the button */
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* This keeps it from turning purple after you click it */
+footer a:visited {
+    color: #ffffff;
+}
+
+/* This makes it glow or change color when you hover over it */
+footer a:hover {
+    background-color: #ee5253;
+    color: white;
+}
+footer {
+  text-align: center;
+  padding: 12px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* Center everything on the contact page */
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh; /* Makes it take up most of the screen */
+    text-align: center;
+    background-color: #fdf6f0;
+}
+
+.contact-btn {
+    display: inline-block;
+    background-color: #ff9f43;
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+/* About Page Specific Styles */
+.about-page-content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.mission-section h1 {
+    color: #ff9f43;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.mission-note {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-style: italic;
+    color: #555;
+    padding: 20px;
+    border-left: 5px solid #ff9f43;
+    background: #fffcf9;
+}
+
+.video-section {
+    margin-top: 50px;
+}
+
+.video-container {
+    margin-top: 20px;
+}
+
+/* Fix for the Back Link to ensure it's not purple/hidden */
+.back-link {
+    color: white !important;
+    background-color: #ff9f43;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.back-link:hover {
+    background-color: #ee5253;
+}
